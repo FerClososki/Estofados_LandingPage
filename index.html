@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>PUREFABRIC | Clinical Upholstery Restoration</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@300;400;500;600&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#001e40",
+                        "on-surface": "#191c1d",
+                        "outline": "#737780",
+                        "outline-variant": "#c3c6d1",
+                        "secondary": "#0060ac",
+                        "primary-fixed-dim": "#a7c8ff",
+                        "on-secondary": "#ffffff",
+                        "tertiary-fixed-dim": "#ffb690",
+                        "on-secondary-fixed-variant": "#004883",
+                        "surface-tint": "#3a5f94",
+                        "surface": "#f8f9fa",
+                        "on-tertiary-fixed-variant": "#723610",
+                        "on-primary-fixed-variant": "#1f477b",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container": "#edeeef",
+                        "surface-container-high": "#e7e8e9",
+                        "on-tertiary-fixed": "#341100",
+                        "on-secondary-container": "#003e73",
+                        "surface-dim": "#d9dadb",
+                        "on-primary-fixed": "#001b3c",
+                        "tertiary": "#381300",
+                        "secondary-fixed": "#d4e3ff",
+                        "secondary-container": "#68abff",
+                        "surface-container-low": "#f3f4f5",
+                        "surface-bright": "#f8f9fa",
+                        "on-tertiary": "#ffffff",
+                        "inverse-primary": "#a7c8ff",
+                        "on-tertiary-container": "#d8885c",
+                        "inverse-on-surface": "#f0f1f2",
+                        "on-surface-variant": "#43474f",
+                        "on-primary": "#ffffff",
+                        "secondary-fixed-dim": "#a4c9ff",
+                        "on-primary-container": "#799dd6",
+                        "surface-container-highest": "#e1e3e4",
+                        "tertiary-container": "#592300",
+                        "surface-variant": "#e1e3e4",
+                        "error": "#ba1a1a",
+                        "primary-fixed": "#d5e3ff",
+                        "primary-container": "#003366",
+                        "error-container": "#ffdad6",
+                        "on-secondary-fixed": "#001c39",
+                        "on-background": "#191c1d",
+                        "on-error": "#ffffff",
+                        "inverse-surface": "#2e3132",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed": "#ffdbca",
+                        "background": "#f8f9fa"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .glass-header {
+            background: rgba(248, 249, 250, 0.8);
+            backdrop-filter: blur(24px);
+        }
+
+        .shadow-ambient {
+            box-shadow: 0 20px 40px rgba(0, 30, 64, 0.06);
+        }
+
+        .transformation-handle {
+            backdrop-filter: blur(8px);
+        }
+    </style>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+
+<body class="bg-surface font-body text-on-surface">
+    <!-- TopAppBar Shared Component -->
+    <header class="fixed top-0 w-full z-50 glass-header shadow-sm">
+        <div class="flex justify-between items-center w-full px-6 py-4 max-w-7xl mx-auto">
+            <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-secondary" data-icon="sanitizer">sanitizer</span>
+                <span
+                    class="text-xl font-black text-slate-900 uppercase tracking-widest font-headline">PUREFABRIC</span>
+            </div>
+            <a class="bg-primary text-on-primary px-5 py-2.5 rounded-md font-semibold text-sm scale-95 duration-200 ease-in-out active:scale-90 hover:bg-primary-container transition-colors"
+                href="#contact">
+                Contato
+            </a>
+        </div>
+    </header>
+    <main>
+        <!-- Hero Section -->
+        <section class="relative min-h-screen flex items-center pt-16 overflow-hidden" id="hero">
+            <div class="absolute inset-0 z-0">
+                <img class="w-full h-full object-cover"
+                    data-alt="Close-up of professional upholstery steam cleaner extraction tool being used on a luxury light grey sofa in a bright modern apartment"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbiBWmPthAOzvL2fPuKBphCi6qeTzwTuZzMBIRqG9oLzvGomVjHtSIw4jZSvX1e8Z6hfYQxYWgqfU44NnWUBHO5a_YfNRIPN5S8vBtP2kXVbZzSUOeF5eltsJ_b5FqoGq72VxoziCBV-Zv-ZmTAfCo9obcW9HLBA_aCuWjV6UcVBl0amcqJ5bMd8Qt5vKugzBLjZsf5dYznKM4WtdMd8ig9z-CUAFyg_qFB-kvsJPyJuyfd-hHJgshaa58EOcw0P85P9Slltxn_8k" />
+                <div class="absolute inset-0 bg-gradient-to-r from-primary/90 via-primary/60 to-transparent"></div>
+            </div>
+            <div class="relative z-10 w-full max-w-7xl mx-auto px-6 py-20 lg:py-32">
+                <div class="max-w-2xl">
+                    <h1
+                        class="text-display-lg font-headline font-extrabold text-on-primary text-4xl md:text-6xl leading-tight tracking-tight mb-6">
+                        Seu sofá parece limpo… mas será que está?
+                    </h1>
+                    <p class="text-xl text-on-primary-container font-light mb-12 max-w-lg">
+                        Elimine ácaros, bactérias e sujeira invisível com tecnologia de higienização clínica.
+                    </p>
+                    <div class="grid grid-cols-2 gap-4 md:flex md:flex-wrap">
+                        <a class="flex items-center justify-center gap-2 bg-surface-container-lowest text-primary px-6 py-4 rounded-xl font-bold shadow-ambient hover:bg-white transition-all duration-300"
+                            href="#hidden-dangers">
+                            <span class="material-symbols-outlined text-xl" data-icon="visibility">visibility</span>
+                            Ver o problema
+                        </a>
+                        <a class="flex items-center justify-center gap-2 bg-white/10 backdrop-blur-md text-white border border-white/20 px-6 py-4 rounded-xl font-bold hover:bg-white/20 transition-all"
+                            href="#before-after">
+                            Ver transformação
+                        </a>
+                        <a class="flex items-center justify-center gap-2 bg-white/10 backdrop-blur-md text-white border border-white/20 px-6 py-4 rounded-xl font-bold hover:bg-white/20 transition-all"
+                            href="#process">
+                            Como funciona
+                        </a>
+                        <a class="flex items-center justify-center gap-2 bg-secondary text-on-secondary px-6 py-4 rounded-xl font-bold shadow-lg shadow-secondary/20 hover:scale-105 transition-transform col-span-2 md:col-span-1"
+                            href="#contact">
+                            Agendar agora
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Hidden Dangers Section -->
+        <section class="py-24 bg-surface px-6" id="hidden-dangers">
+            <div class="max-w-7xl mx-auto">
+                <div class="mb-16 text-center lg:text-left">
+                    <h2 class="font-headline text-3xl md:text-5xl font-bold text-primary mb-4 tracking-tight">O que está
+                        escondido no seu sofá</h2>
+                    <p class="text-on-surface-variant max-w-xl text-lg">A higienização não é apenas estética, é uma
+                        questão de saúde respiratória para sua família.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Card 1 -->
+                    <div
+                        class="bg-surface-container-lowest p-8 rounded-xl shadow-ambient border-b-4 border-secondary/20 hover:border-secondary transition-all group">
+                        <div
+                            class="w-14 h-14 bg-secondary-container/20 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                            <span class="material-symbols-outlined text-secondary text-3xl"
+                                data-icon="bug_report">bug_report</span>
+                        </div>
+                        <h3 class="font-headline text-2xl font-bold text-primary mb-3">Ácaros</h3>
+                        <p class="text-on-surface-variant leading-relaxed">Invisíveis a olho nu, mas os principais
+                            causadores de rinites, asmas e alergias graves em ambientes fechados.</p>
+                    </div>
+                    <!-- Card 2 -->
+                    <div
+                        class="bg-surface-container-lowest p-8 rounded-xl shadow-ambient border-b-4 border-secondary/20 hover:border-secondary transition-all group">
+                        <div
+                            class="w-14 h-14 bg-secondary-container/20 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                            <span class="material-symbols-outlined text-secondary text-3xl"
+                                data-icon="coronavirus">coronavirus</span>
+                        </div>
+                        <h3 class="font-headline text-2xl font-bold text-primary mb-3">Bactérias</h3>
+                        <p class="text-on-surface-variant leading-relaxed">Proliferação constante em tecidos não
+                            higienizados, alimentadas por células mortas e resíduos orgânicos.</p>
+                    </div>
+                    <!-- Card 3 -->
+                    <div
+                        class="bg-surface-container-lowest p-8 rounded-xl shadow-ambient border-b-4 border-secondary/20 hover:border-secondary transition-all group">
+                        <div
+                            class="w-14 h-14 bg-secondary-container/20 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                            <span class="material-symbols-outlined text-secondary text-3xl"
+                                data-icon="texture">texture</span>
+                        </div>
+                        <h3 class="font-headline text-2xl font-bold text-primary mb-3">Sujeira Invisível</h3>
+                        <p class="text-on-surface-variant leading-relaxed">Poeira acumulada e micro-detritos que
+                            funcionam como lixas, degradando a fibra do seu tecido dia após dia.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Before After Section -->
+        <section class="py-24 bg-surface-container-low px-6" id="before-after">
+            <div class="max-w-7xl mx-auto">
+                <div class="text-center mb-16">
+                    <h2 class="font-headline text-4xl md:text-5xl font-extrabold text-primary mb-4">Transformação Real
+                    </h2>
+                    <p class="text-on-surface-variant">A ciência da limpeza aplicada ao seu conforto.</p>
+                </div>
+                <div class="relative aspect-video max-w-5xl mx-auto rounded-xl overflow-hidden shadow-2xl group">
+                    <!-- Simulated Split View -->
+                    <div class="flex h-full">
+                        <div class="w-1/2 relative overflow-hidden border-r border-white/20">
+                            <img class="w-full h-full object-cover grayscale-[0.3]"
+                                data-alt="Close up of a dirty stained fabric couch with dark spots and dust accumulation in a dimly lit room"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkgkpmC1kLQpO378X3qM2UIVkqWaKnQPJojbnjNitjoWFhCUQ4mltyLsKrNjIrh0nbQ7GONetDjau_-CgD4se633E3ka8zxj-vCWqLCJ_7D-XzTiJaF6DN280403C06UL9NPbMgMSe-vx6Bc6p5jxU5mBRt_iIIM8TCxE6HN3onyxKAZaKjUaa72hkPhY97pft0BZOknm2C0dWxN8wwmcWgiS22DSvynW8XHa2N0wrzFRku3W42gJyDRUdvoNa3-tPVkZ8NKYvIyc" />
+                            <div
+                                class="absolute top-4 left-4 bg-primary/80 backdrop-blur-md text-white px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest">
+                                Antes</div>
+                        </div>
+                        <div class="w-1/2 relative overflow-hidden">
+                            <img class="w-full h-full object-cover"
+                                data-alt="Close up of a perfectly clean and bright grey fabric couch with visible soft texture and premium finish in high key lighting"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCiQlIoWh-myhytBNvM-tJZsvddchL-Hhko8evbppMM_vkYVcQNkdfRkJmPmhLUpMslsHaV8dZG-w8t34BTcrdyEKbgJva3QN-KFJ3hFcIGhRlerlq_mFehPYLzkXgm7h60RcSC2PXxPJV0O442Qkaa7IEaGsFAGL3fIzgDQW433uZbsh2gIpvpDQ_TQCCfWinE8DiY7bBdtILibTfxnG8nIaPYA0i4-X4Awozzu8_jqC2vlD8zEZS8AvWuXDFlo0tkeN0C82oHqjE" />
+                            <div
+                                class="absolute top-4 right-4 bg-secondary text-white px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest">
+                                Depois</div>
+                        </div>
+                    </div>
+                    <!-- Transformation Slider Handle (Visual Only for static HTML) -->
+                    <div
+                        class="absolute inset-y-0 left-1/2 -ml-0.5 w-1 bg-white/40 transformation-handle flex items-center justify-center">
+                        <div
+                            class="w-12 h-12 rounded-full bg-secondary text-white flex items-center justify-center shadow-lg border-4 border-white/30 cursor-ew-resize">
+                            <span class="material-symbols-outlined" data-icon="unfold_more">unfold_more</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Process Section -->
+        <section class="py-24 bg-surface px-6" id="process">
+            <div class="max-w-7xl mx-auto">
+                <div class="flex flex-col md:flex-row items-end justify-between mb-16 gap-4">
+                    <div class="max-w-xl">
+                        <h2 class="font-headline text-4xl font-extrabold text-primary mb-4">Nosso Processo</h2>
+                        <p class="text-on-surface-variant text-lg">Um protocolo de 3 etapas projetado para restaurar a
+                            integridade original do seu estofado.</p>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-12 relative">
+                    <!-- Step 1 -->
+                    <div class="relative flex flex-col gap-6">
+                        <div
+                            class="text-display-md font-headline font-black text-secondary/10 absolute -top-8 -left-4 text-7xl select-none">
+                            01</div>
+                        <div class="pt-8">
+                            <h3 class="font-headline text-2xl font-bold text-primary mb-4">Avaliação</h3>
+                            <p class="text-on-surface-variant leading-relaxed">Diagnóstico técnico do tipo de fibra e
+                                natureza das manchas para aplicação dos produtos corretos sem danificar o tecido.</p>
+                        </div>
+                    </div>
+                    <!-- Step 2 -->
+                    <div class="relative flex flex-col gap-6">
+                        <div
+                            class="text-display-md font-headline font-black text-secondary/10 absolute -top-8 -left-4 text-7xl select-none">
+                            02</div>
+                        <div class="pt-8">
+                            <h3 class="font-headline text-2xl font-bold text-primary mb-4">Limpeza Profunda</h3>
+                            <p class="text-on-surface-variant leading-relaxed">Extração por sucção de alta potência
+                                combinada com higienização química hospitalar para remover sujeira incrustada.</p>
+                        </div>
+                    </div>
+                    <!-- Step 3 -->
+                    <div class="relative flex flex-col gap-6">
+                        <div
+                            class="text-display-md font-headline font-black text-secondary/10 absolute -top-8 -left-4 text-7xl select-none">
+                            03</div>
+                        <div class="pt-8">
+                            <h3 class="font-headline text-2xl font-bold text-primary mb-4">Secagem Rápida</h3>
+                            <p class="text-on-surface-variant leading-relaxed">Utilizamos tecnologia de baixa umidade,
+                                permitindo que seu estofado esteja pronto para uso em tempo recorde.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="py-24 bg-surface px-6" id="contact">
+            <div class="max-w-7xl mx-auto flex flex-col lg:flex-row gap-16">
+                <div class="flex-1">
+                    <h2 class="font-headline text-4xl md:text-5xl font-extrabold text-primary mb-6">Sinta a pureza no
+                        seu lar</h2>
+                    <p class="text-xl text-on-surface-variant mb-12">Estamos prontos para revitalizar seu ambiente.
+                        Solicite um orçamento sem compromisso agora mesmo.</p>
+
+                </div>
+            </div>
+            <div class="flex-1 bg-surface-container-low p-8 rounded-2xl shadow-ambient">
+                <form onsubmit="enviarWhats(event)" class="flex flex-col gap-6">
+                    <div>
+                        <label class="block text-sm font-semibold text-primary mb-2">Seu Nome</label>
+                        <input
+                            class="w-full bg-white border-none rounded-xl py-4 px-6 focus:ring-2 focus:ring-secondary/20 placeholder:text-on-surface-variant/50"
+                            placeholder="Como podemos te chamar?" type="text" />
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold text-primary mb-2">WhatsApp</label>
+                        <input
+                            class="w-full bg-white border-none rounded-xl py-4 px-6 focus:ring-2 focus:ring-secondary/20 placeholder:text-on-surface-variant/50"
+                            placeholder="(00) 00000-0000" type="tel" />
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold text-primary mb-2">O que deseja limpar?</label>
+                        <textarea
+                            class="w-full bg-white border-none rounded-xl py-4 px-6 focus:ring-2 focus:ring-secondary/20 placeholder:text-on-surface-variant/50"
+                            placeholder="Sofá, colchão, poltrona..." rows="4"></textarea>
+                    </div>
+                    <button
+                        class="bg-primary text-white font-bold py-4 rounded-xl hover:bg-primary-container transition-colors shadow-lg"
+                        type="submit">
+                        Enviar Solicitação
+                    </button>
+                </form>
+                <div class="flex flex-col gap-6 mt-4">
+                    <div class="flex items-center gap-4 text-on-surface-variant">
+                        <span class="material-symbols-outlined text-secondary"
+                            data-icon="check_circle">check_circle</span>
+                        <span>Orçamento rápido em até 15 minutos</span>
+                    </div>
+                    <div class="flex items-center gap-4 text-on-surface-variant">
+                        <span class="material-symbols-outlined text-secondary"
+                            data-icon="check_circle">check_circle</span>
+                        <span>Atendimento em toda região metropolitana</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer Shared Component -->
+    <footer class="w-full border-t border-slate-200/20 bg-slate-50">
+        <div class="flex flex-col md:flex-row justify-between items-center px-8 py-12 gap-10 w-full max-w-7xl mx-auto">
+            <div class="flex flex-col gap-4">
+                <div class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-secondary" data-icon="sanitizer">sanitizer</span>
+                    <span
+                        class="text-lg font-bold text-slate-900 font-headline tracking-widest uppercase">PUREFABRIC</span>
+                </div>
+                <p class="text-sm text-slate-500 max-w-xs">© 2024 PureFabric Clinical Cleaning. All rights reserved.</p>
+            </div>
+            <nav class="flex flex-wrap justify-center gap-x-8 gap-y-4">
+                <a class="text-slate-500 hover:text-slate-900 transition-opacity font-medium text-sm underline decoration-blue-500 underline-offset-4"
+                    href="#hero">Inicio</a>
+                <a class="text-slate-500 hover:text-slate-900 transition-opacity font-medium text-sm hover:underline decoration-blue-500 underline-offset-4"
+                    href="#hidden-dangers">Higienização</a>
+                <a class="text-slate-500 hover:text-slate-900 transition-opacity font-medium text-sm hover:underline decoration-blue-500 underline-offset-4"
+                    href="#process">Processo</a>
+                <a class="text-slate-500 hover:text-slate-900 transition-opacity font-medium text-sm hover:underline decoration-blue-500 underline-offset-4"
+                    href="#before-after">Galeria</a>
+                <a class="text-slate-500 hover:text-slate-900 transition-opacity font-medium text-sm hover:underline decoration-blue-500 underline-offset-4"
+                    href="#contact">Contato</a>
+            </nav>
+            <div class="flex gap-4">
+                <a class="w-10 h-10 rounded-full bg-primary/5 flex items-center justify-center text-primary hover:bg-secondary hover:text-white transition-all"
+                    href="https://outlook.live.com/mail/0/inbox/compose/new?culture=pt-br&country=br" target="_blank">
+                    <span class="material-symbols-outlined text-xl" data-icon="mail">mail</span>
+                </a>
+                <a class="w-10 h-10 rounded-full bg-primary/5 flex items-center justify-center text-primary hover:bg-secondary hover:text-white transition-all"
+                    href="#">
+                    <span class="material-symbols-outlined text-xl" data-icon="location_on">location_on</span>
+                </a>
+            </div>
+        </div>
+    </footer>
+</body>
+<script>
+    function enviarWhats(event) {
+        event.preventDefault();
+
+        const nome = document.querySelector('input[type=\"text\"]').value;
+        const telefone = document.querySelector('input[type=\"tel\"]').value;
+        const mensagem = document.querySelector('textarea').value;
+
+        const texto = `Olá, meu nome é ${nome}%0AWhatsApp: ${telefone}%0AQuero limpar: ${mensagem}`;
+
+        const numero = "5541987426394";
+
+        window.open(`https://wa.me/${numero}?text=${texto}`, "_blank");
+    }
+</script>
+
+</html>
